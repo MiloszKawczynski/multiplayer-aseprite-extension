@@ -468,10 +468,6 @@ function init(plugin)
 				end
 			end
 
-			if not stillOpen then
-				stopSync(dialogDetector)
-			end
-
 			dialogsUpdate(dialog, dialogDetector)
 
 			if not app.sprite or app.sprite.filename ~= plugin.preferences.syncTab then return end
